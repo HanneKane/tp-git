@@ -1,3 +1,1 @@
-print("Hello"°
-
-x
+print("Bonjour Git"°)
